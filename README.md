@@ -24,11 +24,12 @@
 
 <p align="center"><strong>English</strong> | <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center">AI employee / digital teammate platform · AI coworkers who can work independently</p>
+<p align="center">AI employee / digital teammate platform · AI coworkers who work independently and proactively, 24/7</p>
 
 **OpenMyBot** is built on the Wrok Bot engine: agents running in any host — wrok Code, Claude Code, DeepSeek Harness, pi, and more — can connect through CLI, MCP, or plugins and put its bot capabilities to work.
 
 **Source code**: [github.com/acosmi/wrokbot](https://github.com/acosmi/wrokbot)
+**Related project**: [github.com/acosmi/RSIAgent](https://github.com/acosmi/RSIAgent) · a recursive self-evolving agent system
 
 ## What the bot can do
 
