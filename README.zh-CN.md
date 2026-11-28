@@ -24,11 +24,12 @@
 
 <p align="center"><a href="README.md">English</a> | <strong>简体中文</strong></p>
 
-<p align="center">AI 员工 / 数字队友平台 · 能独立干活的 AI 同事</p>
+<p align="center">AI 员工 / 数字队友平台 · 能独立24小时主动干活的 AI 同事</p>
 
 **OpenMyBot** 基于 Wrok Bot 引擎构建：任何宿主中的智能体——wrok Code、Claude Code、DeepSeek Harness、pi 等——都可以通过 CLI、MCP 或插件接入，直接使用它的 Bot 能力。
 
 **源码**：[github.com/acosmi/wrokbot](https://github.com/acosmi/wrokbot)
+**相关项目**：[github.com/acosmi/RSIAgent](https://github.com/acosmi/RSIAgent) · 递归自我进化智能体系统
 
 ## Bot 能力
 
