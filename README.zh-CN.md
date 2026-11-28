@@ -4,11 +4,29 @@
 
 <h1 align="center">OpenMyBot</h1>
 
+<p align="center">
+  <img alt="openmybot" src="https://img.shields.io/static/v1?label=&amp;message=openmybot&amp;color=0969da&amp;style=flat-square">
+  <img alt="wrokbot" src="https://img.shields.io/static/v1?label=&amp;message=wrokbot&amp;color=0969da&amp;style=flat-square">
+  <img alt="ai-agent" src="https://img.shields.io/static/v1?label=&amp;message=ai-agent&amp;color=0969da&amp;style=flat-square">
+  <img alt="ai-employee" src="https://img.shields.io/static/v1?label=&amp;message=ai-employee&amp;color=0969da&amp;style=flat-square">
+  <img alt="ai-coworker" src="https://img.shields.io/static/v1?label=&amp;message=ai-coworker&amp;color=0969da&amp;style=flat-square">
+  <img alt="digital-teammate" src="https://img.shields.io/static/v1?label=&amp;message=digital-teammate&amp;color=0969da&amp;style=flat-square">
+  <img alt="bot-platform" src="https://img.shields.io/static/v1?label=&amp;message=bot-platform&amp;color=0969da&amp;style=flat-square">
+  <img alt="chatbot" src="https://img.shields.io/static/v1?label=&amp;message=chatbot&amp;color=0969da&amp;style=flat-square">
+  <img alt="agentic-ai" src="https://img.shields.io/static/v1?label=&amp;message=agentic-ai&amp;color=0969da&amp;style=flat-square">
+  <img alt="computer-use" src="https://img.shields.io/static/v1?label=&amp;message=computer-use&amp;color=0969da&amp;style=flat-square">
+  <img alt="browser-automation" src="https://img.shields.io/static/v1?label=&amp;message=browser-automation&amp;color=0969da&amp;style=flat-square">
+  <img alt="desktop-automation" src="https://img.shields.io/static/v1?label=&amp;message=desktop-automation&amp;color=0969da&amp;style=flat-square">
+  <img alt="mcp" src="https://img.shields.io/static/v1?label=&amp;message=mcp&amp;color=0969da&amp;style=flat-square">
+  <img alt="rust" src="https://img.shields.io/static/v1?label=&amp;message=rust&amp;color=0969da&amp;style=flat-square">
+  <img alt="macos" src="https://img.shields.io/static/v1?label=&amp;message=macos&amp;color=0969da&amp;style=flat-square">
+</p>
+
 <p align="center"><a href="README.md">English</a> | <strong>简体中文</strong></p>
 
 <p align="center">AI 员工 / 数字队友平台 · 能独立干活的 AI 同事</p>
 
-**OpenMyBot** 基于 Wrok Bot 引擎构建，是一个使用 Rust 编写的 AI 员工 / 数字队友平台，定位为“能独立干活的 AI 同事”。平台由桌面宿主、服务端、Web 界面和开发中的移动客户端组成，首版优先面向 macOS。
+**OpenMyBot** 基于 Wrok Bot 引擎构建：任何宿主中的智能体——wrok Code、Claude Code、DeepSeek Harness、pi 等——都可以通过 CLI、MCP 或插件接入，直接使用它的 Bot 能力。
 
 **源码**：[github.com/acosmi/wrokbot](https://github.com/acosmi/wrokbot)
 
